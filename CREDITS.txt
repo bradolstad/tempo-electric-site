@@ -1,0 +1,15 @@
+Tempo Electric Service draft website - photo credits
+All photos are from Pexels and are used under the Pexels License (free for commercial use, no attribution required).
+These are stock photos, not photos of Tempo jobs.
+
+filename            photographer                       source page
+assets/hero.jpg     ranjeet .                          https://www.pexels.com/photo/a-man-is-working-on-an-electrical-panel-27928760/
+assets/about.jpg    ranjeet .                          https://www.pexels.com/photo/a-man-is-working-on-an-electrical-panel-27928761/
+assets/work-1.jpg   Ksenia Chernaya                    https://www.pexels.com/photo/an-electrician-using-screwdriver-to-repair-the-ac-power-plugs-and-sockets-5691589/
+assets/work-2.jpg   smart-me AG                          https://www.pexels.com/photo/high-voltage-electrical-panel-with-circuit-breakers-35573433/
+assets/work-3.jpg   İrfan Simsar                       https://www.pexels.com/photo/modern-industrial-ceiling-with-minimalist-lighting-31602660/
+assets/work-4.jpg   Ed Harvey                          https://www.pexels.com/photo/an-electric-car-charger-on-a-wall-5391509/
+assets/work-5.jpg   Dylan Spangler                     https://www.pexels.com/photo/modern-commercial-interior-lighting-12234617/
+assets/work-6.jpg   Vladislovas Sketerskis             https://www.pexels.com/photo/modern-urban-apartment-building-exterior-37339932/
+
+Photos were cropped and resized for the layout.
