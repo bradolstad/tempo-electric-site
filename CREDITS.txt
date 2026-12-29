@@ -1,15 +1,52 @@
-Tempo Electric Service draft website - photo credits
-All photos are from Pexels and are used under the Pexels License (free for commercial use, no attribution required).
-These are stock photos, not photos of Tempo jobs.
+Tempo Electric Service website - photo credits
+These are illustrative stock images, not photos of Tempo jobs.
 
-filename            photographer                       source page
-assets/hero.jpg     ranjeet .                          https://www.pexels.com/photo/a-man-is-working-on-an-electrical-panel-27928760/
-assets/about.jpg    ranjeet .                          https://www.pexels.com/photo/a-man-is-working-on-an-electrical-panel-27928761/
-assets/work-1.jpg   Ksenia Chernaya                    https://www.pexels.com/photo/an-electrician-using-screwdriver-to-repair-the-ac-power-plugs-and-sockets-5691589/
-assets/work-2.jpg   smart-me AG                          https://www.pexels.com/photo/high-voltage-electrical-panel-with-circuit-breakers-35573433/
-assets/work-3.jpg   İrfan Simsar                       https://www.pexels.com/photo/modern-industrial-ceiling-with-minimalist-lighting-31602660/
-assets/work-4.jpg   Ed Harvey                          https://www.pexels.com/photo/an-electric-car-charger-on-a-wall-5391509/
-assets/work-5.jpg   Dylan Spangler                     https://www.pexels.com/photo/modern-commercial-interior-lighting-12234617/
-assets/work-6.jpg   Vladislovas Sketerskis             https://www.pexels.com/photo/modern-urban-apartment-building-exterior-37339932/
+assets/hero.jpg
+  Author: Shameer Vayalakkad Hydrose
+  Source: https://www.pexels.com/photo/modern-control-room-with-electrical-panels-33706868/
+  License: Pexels License — free for commercial use, no attribution required (https://www.pexels.com/license/)
+  Changes: cropped or resized; converted to JPEG.
 
-Photos were cropped and resized for the layout.
+assets/about.jpg
+  Author: ERIC MUFASA
+  Source: https://www.pexels.com/photo/electrical-devices-and-a-pliers-6349399/
+  License: Pexels License — free for commercial use, no attribution required (https://www.pexels.com/license/)
+  Changes: cropped or resized; converted to JPEG.
+
+assets/work-1.jpg
+  Author: Sniper120
+  Source: https://commons.wikimedia.org/wiki/File:CAN-USA_Power_Outlet.jpg
+  License: Public domain
+  Changes: cropped and resized; surrounding wall extended; converted to JPEG.
+
+assets/work-2.jpg
+  Author: Siemens
+  Source: https://commons.wikimedia.org/wiki/File:Niederspannungs-Schaltanlage.png
+  License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Changes: cropped or resized; converted to JPEG.
+
+assets/work-3.jpg
+  Author: Dainé Zeferino
+  Source: https://www.pexels.com/photo/37184393/
+  License: Pexels License — free for commercial use, no attribution required (https://www.pexels.com/license/)
+  Changes: cropped or resized; converted to JPEG.
+
+assets/work-4.jpg
+  Author: Magda Ehlers
+  Source: https://www.pexels.com/photo/charging-station-for-electric-cars-15158968/
+  License: Pexels License — free for commercial use, no attribution required (https://www.pexels.com/license/)
+  Changes: cropped or resized; converted to JPEG.
+
+assets/work-5.jpg
+  Author: Plato Terentev
+  Source: https://www.pexels.com/photo/38240587/
+  License: Pexels License — free for commercial use, no attribution required (https://www.pexels.com/license/)
+  Changes: cropped or resized; converted to JPEG.
+
+assets/work-6.jpg
+  Author: Luca Arfini
+  Source: https://www.pexels.com/photo/33331096/
+  License: Pexels License — free for commercial use, no attribution required (https://www.pexels.com/license/)
+  Changes: cropped or resized; converted to JPEG.
+
+The cropped or resized versions of the CC BY-SA images are available under the same license as their respective originals.
